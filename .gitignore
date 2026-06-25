@@ -1,0 +1,46 @@
+# === FastAPI / Python Secrets ===
+.env
+*.env
+.env.*
+!.env.example
+
+# === Python / Virtual Environments ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# === Testing & Code Quality ===
+.pytest_cache/
+.htmlcov/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+.mypy_cache/
+.ruff_cache/
+
+# === Databases (SQLite / Local Dumps) ===
+*.db
+*.sqlite3
+*.sql
+
+# === Logs ===
+*.log
+logs/
+
+# === IDEs and Editors ===
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# === Operating System Files ===
+.DS_Store
+Thumbs.db
